@@ -1,0 +1,25 @@
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Backup files
+*.backup
+*.bak
+
+# Streamlit logs
+streamlit_log.txt
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Training datasets (not needed to run the deployed app)
+food_waste_dataset.csv
+Groceries_Sales_data.csv
