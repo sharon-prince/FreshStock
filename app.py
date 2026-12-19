@@ -461,6 +461,25 @@ div[data-testid="stMetricValue"] {
     font-size: 20px;
     color: var(--ink-3) !important;
 }
+
+/* Widget labels, uploader text, and metric text */
+.stApp label,
+.stApp [data-testid="stWidgetLabel"] *,
+.stApp [data-testid="stMarkdownContainer"] p {
+    color: var(--ink) !important;
+}
+
+[data-testid="stFileUploaderDropzone"] * {
+    color: var(--ink-2) !important;
+}
+
+[data-testid="stMetricLabel"] *,
+[data-testid="stMetricValue"] * {
+    color: var(--ink) !important;
+}
+[data-testid="stMetricLabel"] * {
+    color: var(--ink-3) !important;
+}
 </style>
 """
 
