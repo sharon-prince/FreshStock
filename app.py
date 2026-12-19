@@ -480,6 +480,20 @@ div[data-testid="stMetricValue"] {
 [data-testid="stMetricLabel"] * {
     color: var(--ink-3) !important;
 }
+
+.explain {
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin-bottom: 18px;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--ink);
+    border-left: 4px solid;
+}
+
+.explain.high   { background: var(--high-tint);   border-color: var(--high); }
+.explain.medium { background: var(--medium-tint); border-color: var(--medium); }
+.explain.low    { background: var(--low-tint);    border-color: var(--low); }
 </style>
 """
 
@@ -808,12 +822,11 @@ def render_waste():
             ),
         }
 
-        st.info(
-            risk_explanations.get(
-                level,
-                "Review the suggested actions for this prediction."
-            )
-        )
+        show(f"""
+<div class="explain {key}">
+    {risk_explanations.get(level, "Review the suggested actions for this prediction.")}
+</div>
+""")
 
 
         st.markdown("#### Suggested actions")
